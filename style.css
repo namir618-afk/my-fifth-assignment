@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.container {
+  border: 2px solid #ccc;
+  padding: 20px;
+  height: 600px;
+  position: relative;
+}
+
+.box {
+  width: 150px;
+  padding: 15px;
+  margin: 15px 0;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+/* A - STATIC */
+.static {
+  background: teal;
+  position: static;
+}
+
+/* B - RELATIVE */
+.relative {
+  background: purple;
+  position: relative;
+  top: 20px;
+  left: 20px;
+}
+
+/* C - ABSOLUTE */
+.absolute {
+  background: crimson;
+  position: absolute;
+  top: 50px;
+  right: 20px;
+}
+
+/* D - FIXED */
+.fixed {
+  background: darkorange;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+/* E - STICKY */
+.sticky {
+  background: royalblue;
+  position: sticky;
+  top: 10px;
+}
